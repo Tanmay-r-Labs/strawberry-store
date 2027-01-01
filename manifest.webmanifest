@@ -8,7 +8,7 @@
   "theme_color": "#e11d48",
   "icons": [
     {
-      "src": "/assets/strawberry-logo.png",
+      "src": "/strawberry-logo.png",
       "sizes": "256x256",
       "type": "image/png",
       "purpose": "any"
