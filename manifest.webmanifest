@@ -1,0 +1,17 @@
+{
+  "name": "StrawberryMC Store",
+  "short_name": "StrawberryMC",
+  "description": "Official Lifesteal SMP ranks, crate keys, berry shards, and giftcards for play.strawberrymc.fun (:19132).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10060f",
+  "theme_color": "#e11d48",
+  "icons": [
+    {
+      "src": "/assets/strawberry-logo.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

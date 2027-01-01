@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/assets/strawberry-logo.png" />
+    <link rel="apple-touch-icon" href="/assets/strawberry-logo.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#E11D48" />
+    <script>
+      (function () {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var redirectPath = params.get('p');
+          if (
+            redirectPath &&
+            redirectPath.charAt(0) === '/' &&
+            redirectPath.charAt(1) !== '/' &&
+            redirectPath.charAt(1) !== '\\' &&
+            !/[\x00-\x1f\x7f]/.test(redirectPath)
+          ) {
+            var resolved = new URL(redirectPath, window.location.origin);
+            if (resolved.origin === window.location.origin) {
+              window.history.replaceState(
+                null,
+                '',
+                resolved.pathname + resolved.search + resolved.hash
+              );
+            }
+          }
+        } catch (_e) {
+          // Ignore malformed URLs or environments without URLSearchParams
+        }
+      })();
+    </script>
+    <meta
+      name="description"
+      content="StrawberryMC Official Store — Lifesteal SMP ranks, crate keys, berry shards, and giftcards for Java & Bedrock (play.strawberrymc.fun :19132)."
+    />
+    <meta property="og:title" content="StrawberryMC Store | play.strawberrymc.fun" />
+    <meta
+      property="og:description"
+      content="Browse ranks, crate keys, berry shards, and giftcards on StrawberryMC Lifesteal SMP. Instant FamPay UPI checkout for Java & Bedrock."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/strawberry-logo.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="StrawberryMC Store — Frosted Lifesteal SMP" />
+    <meta
+      name="twitter:description"
+      content="Ranks, crate keys, berry shards, and giftcards for play.strawberrymc.fun (Java & Bedrock :19132)."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "StrawberryMC Store",
+        "description": "Official Lifesteal SMP storefront for play.strawberrymc.fun (Java & Bedrock :19132)."
+      }
+    </script>
+    <title>StrawberryMC Store — Frosted Lifesteal SMP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Russo+One&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-816C1e0j.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BLDhjGjj.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="padding:32px;text-align:center;font-family:sans-serif;color:#fff5f7;background:#10060f;">
+        Please enable JavaScript to browse the StrawberryMC Store.
+      </div>
+    </noscript>
+  </body>
+</html>
